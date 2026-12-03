@@ -1,5 +1,5 @@
 import random
-secret_num = str(random.randint(100, 999))
+secret_num = ''.join(random.sample('0123456789', 3))
 
 attempt = 0
 while attempt < 10:
